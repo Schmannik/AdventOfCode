@@ -30,4 +30,5 @@ for line in f:
         result += pattern[pattern.index(sortedline[i-1])+1:].index(sortedline[i]) + 1
     print("Row %i:\t%i" % (row, result))
 
-print("----------- %.3f Sekunden -----------" % (time.time() - startTime))
+print("----------- %.3f seconds -----------" % (time.time() - startTime))
+# 0.001 seconds
