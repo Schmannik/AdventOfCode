@@ -1,4 +1,4 @@
-import os
+from pathlib import Path
 import time
 
 
@@ -20,7 +20,7 @@ def checkP1(f: list[str], p1: tuple):
 
 startTime = time.time()
 
-f = [item.replace("\n", "") for item in open(os.path.dirname(__file__) + ("\\test.txt" if (TESTING == 1) else "\\input.txt"), "r").readlines()]
+f = [item.replace("\n", "") for item in open(Path(__file__).parent / ("test.txt" if (TESTING == 1) else "input.txt"), "r").readlines()]
 
 print("Part 1")
 result = 0
