@@ -1,6 +1,7 @@
 from pathlib import Path
-import math
 import time
+
+
 start_time = time.time()
 
 TESTING = 0
@@ -16,10 +17,10 @@ for line in f:
 sorted_by_values = dict(sorted(dt.items(), key=lambda item: item[1], reverse=True))
 vals = [int(val) for val in list(sorted_by_values.keys())]
 
-result1 = math.prod(vals[:3])
+result1 = vals[0] * vals[1] * vals[2]
 print("result 1:\t", result1)
 
-result2 = math.prod(vals[-3:])
+result2 = vals[-3] * vals[-2] * vals[-1]
 print("result 2:\t", result2)
 
 print("--- %.5s seconds ---" % (time.time() - start_time))
