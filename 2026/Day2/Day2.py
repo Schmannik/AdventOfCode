@@ -1,10 +1,10 @@
-import os
+from pathlib import Path
 import time
 
 startTime = time.time()
-testing = 0
+TESTING = 0
 
-f = ["r" + item.replace("\n", "") for item in open(os.path.dirname(__file__) + ("\\test.txt" if (testing == 1) else "\\input.txt"), "r").readlines()]
+f = ["r" + item.replace("\n", "") for item in open(Path(__file__).parent / ("test.txt" if (TESTING == 1) else "input.txt"), "r").readlines()]
 
 print("Part 1")
 pattern = "roygbvroygbv"
